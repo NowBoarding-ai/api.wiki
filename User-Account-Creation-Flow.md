@@ -1,4 +1,4 @@
-# Account Creation Flow
+# User Account Creation Flow
 
 To register and activate a new user:
 
