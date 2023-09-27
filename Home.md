@@ -4,7 +4,7 @@ The goal of this wiki is to document the different APIs and flows on NowBoarding
 
 ## User APIs
 
-Creating an account
+[[Creating an account and Validating an account|User Account Creation Flow]]
 
 ### User Account APIs
 
