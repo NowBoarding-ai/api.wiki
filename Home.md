@@ -7,13 +7,13 @@ The goal of this wiki is to document the different APIs and flows on NowBoarding
 * [[Session Initialization|User-Session-Flow]]
 
 ### User Account APIs
+* UserAccount.id == User.id
 
 ### User Profile APIs
+* UserProfile.id == User.id
 
 ### User Session APIs
-* [User Session :: Create](https://nowboarding.ai/api/#post-/v1/user/session/create)
-* [User Session :: Delete](https://nowboarding.ai/api/#post-/v1/user/session/delete)
-* [User Session :: Get](https://nowboarding.ai/api/#get-/v1/user/session/get)
+* UserSession.userId == User.id
 
 ## Supplier APIs
 
