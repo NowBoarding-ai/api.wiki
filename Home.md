@@ -8,6 +8,8 @@ The goal of this wiki is to document the different APIs and flows on NowBoarding
 
 ### User Account APIs
 
+### User Profile APIs
+
 ### User Session APIs
 
 ## Supplier APIs
