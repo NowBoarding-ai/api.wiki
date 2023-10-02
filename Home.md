@@ -3,7 +3,6 @@
 The goal of this wiki is to document the different APIs and flows on NowBoarding's platform.
 
 ## User APIs
-* Public if 'visibility' of the account is PUBLIC, otherwise private
 * [[Creating an account and Validating an account|User-Account-Creation-Flow]]
 * [[Session Initialization|User-Session-Flow]]
 
