@@ -1,1 +1,1 @@
-(c) 2023 [NowBoarding Inc.](https://nowboarding.ai)
+Copyright (c) 2023 [NowBoarding Inc.](https://nowboarding.ai) — All Rights Reserved
