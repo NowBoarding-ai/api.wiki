@@ -13,7 +13,7 @@ Supplier integrations allow connections to Payment Facilitators (PayFac) as well
 ## Supported Supplier Integrations
 
 ### Square
-#### Important links:
+#### Important links
 * [Square OAuth API Overview](https://developer.squareup.com/docs/oauth-api/overview)
 * [Square Web Payments SDK Overview](https://developer.squareup.com/docs/web-payments/overview)
 
